@@ -1,0 +1,3315 @@
+{
+    "dataset": "Places-LT",
+    "taxonomy_name": "places_lt_scene16_fixed_manual_v2",
+    "num_fine_classes": 365,
+    "num_basic_classes": 16,
+    "coarse_id_to_name": {
+        "0": "indoor_residential",
+        "1": "indoor_public",
+        "2": "education_culture",
+        "3": "industrial_workplace",
+        "4": "transportation",
+        "5": "urban_built",
+        "6": "rural_agricultural",
+        "7": "natural_landscape",
+        "8": "water_coastal",
+        "9": "sports_recreation",
+        "10": "religious_historic",
+        "11": "food_dining",
+        "12": "entertainment_leisure",
+        "13": "shopping_service",
+        "14": "infrastructure_utility",
+        "15": "misc_structured"
+    },
+    "class_names": [
+        "airfield",
+        "airplane_cabin",
+        "airport_terminal",
+        "alcove",
+        "alley",
+        "amphitheater",
+        "amusement_arcade",
+        "amusement_park",
+        "apartment_building_outdoor",
+        "aquarium",
+        "aqueduct",
+        "arcade",
+        "arch",
+        "archaelogical_excavation",
+        "archive",
+        "arena_hockey",
+        "arena_performance",
+        "arena_rodeo",
+        "army_base",
+        "art_gallery",
+        "art_school",
+        "art_studio",
+        "artists_loft",
+        "assembly_line",
+        "athletic_field_outdoor",
+        "atrium_public",
+        "attic",
+        "auditorium",
+        "auto_factory",
+        "auto_showroom",
+        "badlands",
+        "bakery_shop",
+        "balcony_exterior",
+        "balcony_interior",
+        "ball_pit",
+        "ballroom",
+        "bamboo_forest",
+        "bank_vault",
+        "banquet_hall",
+        "bar",
+        "barn",
+        "barndoor",
+        "baseball_field",
+        "basement",
+        "basketball_court_indoor",
+        "bathroom",
+        "bazaar_indoor",
+        "bazaar_outdoor",
+        "beach",
+        "beach_house",
+        "beauty_salon",
+        "bedchamber",
+        "bedroom",
+        "beer_garden",
+        "beer_hall",
+        "berth",
+        "biology_laboratory",
+        "boardwalk",
+        "boat_deck",
+        "boathouse",
+        "bookstore",
+        "booth_indoor",
+        "botanical_garden",
+        "bow_window_indoor",
+        "bowling_alley",
+        "boxing_ring",
+        "bridge",
+        "building_facade",
+        "bullring",
+        "burial_chamber",
+        "bus_interior",
+        "bus_station_indoor",
+        "butchers_shop",
+        "butte",
+        "cabin_outdoor",
+        "cafeteria",
+        "campsite",
+        "campus",
+        "canal_natural",
+        "canal_urban",
+        "candy_store",
+        "canyon",
+        "car_interior",
+        "carrousel",
+        "castle",
+        "catacomb",
+        "cemetery",
+        "chalet",
+        "chemistry_lab",
+        "childs_room",
+        "church_indoor",
+        "church_outdoor",
+        "classroom",
+        "clean_room",
+        "cliff",
+        "closet",
+        "clothing_store",
+        "coast",
+        "cockpit",
+        "coffee_shop",
+        "computer_room",
+        "conference_center",
+        "conference_room",
+        "construction_site",
+        "corn_field",
+        "corral",
+        "corridor",
+        "cottage",
+        "courthouse",
+        "courtyard",
+        "creek",
+        "crevasse",
+        "crosswalk",
+        "dam",
+        "delicatessen",
+        "department_store",
+        "desert_road",
+        "desert_sand",
+        "desert_vegetation",
+        "diner_outdoor",
+        "dining_hall",
+        "dining_room",
+        "discotheque",
+        "doorway_outdoor",
+        "dorm_room",
+        "downtown",
+        "dressing_room",
+        "driveway",
+        "drugstore",
+        "elevator_door",
+        "elevator_lobby",
+        "elevator_shaft",
+        "embassy",
+        "engine_room",
+        "entrance_hall",
+        "escalator_indoor",
+        "excavation",
+        "fabric_store",
+        "farm",
+        "fastfood_restaurant",
+        "field_cultivated",
+        "field_road",
+        "field_wild",
+        "fire_escape",
+        "fire_station",
+        "fishpond",
+        "flea_market_indoor",
+        "florist_shop_indoor",
+        "food_court",
+        "football_field",
+        "forest_broadleaf",
+        "forest_path",
+        "forest_road",
+        "formal_garden",
+        "fountain",
+        "galley",
+        "garage_indoor",
+        "garage_outdoor",
+        "gas_station",
+        "gazebo_exterior",
+        "general_store_indoor",
+        "general_store_outdoor",
+        "gift_shop",
+        "glacier",
+        "golf_course",
+        "greenhouse_indoor",
+        "greenhouse_outdoor",
+        "grotto",
+        "gymnasium_indoor",
+        "hangar_indoor",
+        "hangar_outdoor",
+        "harbor",
+        "hardware_store",
+        "hayfield",
+        "heliport",
+        "highway",
+        "home_office",
+        "home_theater",
+        "hospital",
+        "hospital_room",
+        "hot_spring",
+        "hotel_outdoor",
+        "hotel_room",
+        "house",
+        "hunting_lodge_outdoor",
+        "ice_cream_parlor",
+        "ice_floe",
+        "ice_shelf",
+        "ice_skating_rink_indoor",
+        "ice_skating_rink_outdoor",
+        "iceberg",
+        "igloo",
+        "industrial_area",
+        "inn_outdoor",
+        "islet",
+        "jacuzzi_indoor",
+        "jail_cell",
+        "japanese_garden",
+        "jewelry_shop",
+        "junkyard",
+        "kasbah",
+        "kennel_outdoor",
+        "kindergarden_classroom",
+        "kitchen",
+        "lagoon",
+        "lake_natural",
+        "landfill",
+        "landing_deck",
+        "laundromat",
+        "lawn",
+        "lecture_room",
+        "legislative_chamber",
+        "library_indoor",
+        "library_outdoor",
+        "lighthouse",
+        "living_room",
+        "loading_dock",
+        "lobby",
+        "lock_chamber",
+        "locker_room",
+        "mansion",
+        "manufactured_home",
+        "market_indoor",
+        "market_outdoor",
+        "marsh",
+        "martial_arts_gym",
+        "mausoleum",
+        "medina",
+        "mezzanine",
+        "moat_water",
+        "mosque_outdoor",
+        "motel",
+        "mountain",
+        "mountain_path",
+        "mountain_snowy",
+        "movie_theater_indoor",
+        "museum_indoor",
+        "museum_outdoor",
+        "music_studio",
+        "natural_history_museum",
+        "nursery",
+        "nursing_home",
+        "oast_house",
+        "ocean",
+        "office",
+        "office_building",
+        "office_cubicles",
+        "oilrig",
+        "operating_room",
+        "orchard",
+        "orchestra_pit",
+        "pagoda",
+        "palace",
+        "pantry",
+        "park",
+        "parking_garage_indoor",
+        "parking_garage_outdoor",
+        "parking_lot",
+        "pasture",
+        "patio",
+        "pavilion",
+        "pet_shop",
+        "pharmacy",
+        "phone_booth",
+        "physics_laboratory",
+        "picnic_area",
+        "pier",
+        "pizzeria",
+        "playground",
+        "playroom",
+        "plaza",
+        "pond",
+        "porch",
+        "promenade",
+        "pub_indoor",
+        "racecourse",
+        "raceway",
+        "raft",
+        "railroad_track",
+        "rainforest",
+        "reception",
+        "recreation_room",
+        "repair_shop",
+        "residential_neighborhood",
+        "restaurant",
+        "restaurant_kitchen",
+        "restaurant_patio",
+        "rice_paddy",
+        "river",
+        "rock_arch",
+        "roof_garden",
+        "rope_bridge",
+        "ruin",
+        "runway",
+        "sandbox",
+        "sauna",
+        "schoolhouse",
+        "science_museum",
+        "server_room",
+        "shed",
+        "shoe_shop",
+        "shopfront",
+        "shopping_mall_indoor",
+        "shower",
+        "ski_resort",
+        "ski_slope",
+        "sky",
+        "skyscraper",
+        "slum",
+        "snowfield",
+        "soccer_field",
+        "stable",
+        "stadium_baseball",
+        "stadium_football",
+        "stadium_soccer",
+        "stage_indoor",
+        "stage_outdoor",
+        "staircase",
+        "storage_room",
+        "street",
+        "subway_station_platform",
+        "supermarket",
+        "sushi_bar",
+        "swamp",
+        "swimming_hole",
+        "swimming_pool_indoor",
+        "swimming_pool_outdoor",
+        "synagogue_outdoor",
+        "television_room",
+        "television_studio",
+        "temple_asia",
+        "throne_room",
+        "ticket_booth",
+        "topiary_garden",
+        "tower",
+        "toyshop",
+        "train_interior",
+        "train_station_platform",
+        "tree_farm",
+        "tree_house",
+        "trench",
+        "tundra",
+        "underwater_ocean_deep",
+        "utility_room",
+        "valley",
+        "vegetable_garden",
+        "veterinarians_office",
+        "viaduct",
+        "village",
+        "vineyard",
+        "volcano",
+        "volleyball_court_outdoor",
+        "waiting_room",
+        "water_park",
+        "water_tower",
+        "waterfall",
+        "watering_hole",
+        "wave",
+        "wet_bar",
+        "wheat_field",
+        "wind_farm",
+        "windmill",
+        "yard",
+        "youth_hostel",
+        "zen_garden"
+    ],
+    "fine_to_coarse": [
+        4,
+        4,
+        4,
+        0,
+        5,
+        12,
+        9,
+        9,
+        0,
+        8,
+        14,
+        12,
+        5,
+        10,
+        2,
+        9,
+        12,
+        9,
+        14,
+        2,
+        2,
+        2,
+        2,
+        3,
+        9,
+        1,
+        0,
+        2,
+        3,
+        13,
+        7,
+        11,
+        0,
+        0,
+        9,
+        12,
+        7,
+        13,
+        11,
+        11,
+        6,
+        6,
+        9,
+        0,
+        9,
+        0,
+        13,
+        13,
+        8,
+        8,
+        13,
+        0,
+        0,
+        11,
+        11,
+        4,
+        3,
+        8,
+        4,
+        8,
+        13,
+        13,
+        7,
+        0,
+        9,
+        9,
+        14,
+        5,
+        9,
+        10,
+        4,
+        4,
+        13,
+        7,
+        0,
+        11,
+        9,
+        2,
+        8,
+        8,
+        13,
+        7,
+        4,
+        12,
+        10,
+        10,
+        10,
+        0,
+        3,
+        0,
+        10,
+        10,
+        2,
+        3,
+        7,
+        0,
+        13,
+        8,
+        4,
+        11,
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        1,
+        0,
+        5,
+        5,
+        8,
+        7,
+        5,
+        14,
+        11,
+        13,
+        7,
+        7,
+        7,
+        11,
+        11,
+        11,
+        12,
+        5,
+        0,
+        5,
+        13,
+        4,
+        13,
+        1,
+        1,
+        1,
+        5,
+        3,
+        1,
+        13,
+        3,
+        13,
+        6,
+        11,
+        6,
+        6,
+        6,
+        14,
+        14,
+        8,
+        13,
+        13,
+        11,
+        9,
+        7,
+        7,
+        7,
+        7,
+        14,
+        11,
+        4,
+        4,
+        4,
+        7,
+        13,
+        13,
+        13,
+        7,
+        9,
+        6,
+        6,
+        7,
+        9,
+        4,
+        4,
+        8,
+        13,
+        6,
+        4,
+        4,
+        3,
+        12,
+        1,
+        1,
+        8,
+        1,
+        1,
+        0,
+        0,
+        11,
+        8,
+        8,
+        9,
+        9,
+        8,
+        0,
+        3,
+        1,
+        8,
+        0,
+        5,
+        7,
+        13,
+        3,
+        5,
+        6,
+        2,
+        11,
+        8,
+        8,
+        3,
+        4,
+        13,
+        7,
+        2,
+        1,
+        2,
+        2,
+        14,
+        0,
+        4,
+        1,
+        14,
+        1,
+        0,
+        0,
+        13,
+        13,
+        8,
+        9,
+        10,
+        5,
+        1,
+        8,
+        10,
+        1,
+        7,
+        7,
+        7,
+        12,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        6,
+        8,
+        3,
+        3,
+        3,
+        14,
+        1,
+        6,
+        12,
+        10,
+        10,
+        11,
+        9,
+        4,
+        4,
+        4,
+        6,
+        0,
+        15,
+        13,
+        13,
+        14,
+        3,
+        9,
+        8,
+        11,
+        9,
+        0,
+        5,
+        8,
+        0,
+        5,
+        11,
+        9,
+        9,
+        8,
+        4,
+        7,
+        1,
+        9,
+        13,
+        0,
+        11,
+        11,
+        11,
+        6,
+        8,
+        7,
+        7,
+        14,
+        10,
+        4,
+        9,
+        12,
+        2,
+        2,
+        3,
+        6,
+        13,
+        13,
+        13,
+        0,
+        9,
+        9,
+        15,
+        5,
+        5,
+        7,
+        9,
+        6,
+        9,
+        9,
+        9,
+        12,
+        12,
+        1,
+        15,
+        5,
+        4,
+        13,
+        11,
+        8,
+        8,
+        9,
+        9,
+        10,
+        0,
+        12,
+        10,
+        10,
+        13,
+        7,
+        14,
+        13,
+        4,
+        4,
+        6,
+        0,
+        15,
+        7,
+        8,
+        3,
+        7,
+        6,
+        13,
+        4,
+        5,
+        6,
+        7,
+        9,
+        1,
+        9,
+        14,
+        8,
+        8,
+        8,
+        11,
+        6,
+        14,
+        6,
+        5,
+        1,
+        7
+    ],
+    "fine_class_metadata": [
+        {
+            "id": 0,
+            "class_name": "airfield",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 219
+        },
+        {
+            "id": 1,
+            "class_name": "airplane_cabin",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 20
+        },
+        {
+            "id": 2,
+            "class_name": "airport_terminal",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 115
+        },
+        {
+            "id": 3,
+            "class_name": "alcove",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 86
+        },
+        {
+            "id": 4,
+            "class_name": "alley",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 229
+        },
+        {
+            "id": 5,
+            "class_name": "amphitheater",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 33
+        },
+        {
+            "id": 6,
+            "class_name": "amusement_arcade",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 25
+        },
+        {
+            "id": 7,
+            "class_name": "amusement_park",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 4980
+        },
+        {
+            "id": 8,
+            "class_name": "apartment_building_outdoor",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 108
+        },
+        {
+            "id": 9,
+            "class_name": "aquarium",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 2612
+        },
+        {
+            "id": 10,
+            "class_name": "aqueduct",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 33
+        },
+        {
+            "id": 11,
+            "class_name": "arcade",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 39
+        },
+        {
+            "id": 12,
+            "class_name": "arch",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 2400
+        },
+        {
+            "id": 13,
+            "class_name": "archaelogical_excavation",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 87
+        },
+        {
+            "id": 14,
+            "class_name": "archive",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 12
+        },
+        {
+            "id": 15,
+            "class_name": "arena_hockey",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 225
+        },
+        {
+            "id": 16,
+            "class_name": "arena_performance",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 41
+        },
+        {
+            "id": 17,
+            "class_name": "arena_rodeo",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 98
+        },
+        {
+            "id": 18,
+            "class_name": "army_base",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 191
+        },
+        {
+            "id": 19,
+            "class_name": "art_gallery",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 1582
+        },
+        {
+            "id": 20,
+            "class_name": "art_school",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 37
+        },
+        {
+            "id": 21,
+            "class_name": "art_studio",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 78
+        },
+        {
+            "id": 22,
+            "class_name": "artists_loft",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 48
+        },
+        {
+            "id": 23,
+            "class_name": "assembly_line",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 7
+        },
+        {
+            "id": 24,
+            "class_name": "athletic_field_outdoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 1530
+        },
+        {
+            "id": 25,
+            "class_name": "atrium_public",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 56
+        },
+        {
+            "id": 26,
+            "class_name": "attic",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 93
+        },
+        {
+            "id": 27,
+            "class_name": "auditorium",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 84
+        },
+        {
+            "id": 28,
+            "class_name": "auto_factory",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 18
+        },
+        {
+            "id": 29,
+            "class_name": "auto_showroom",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 183
+        },
+        {
+            "id": 30,
+            "class_name": "badlands",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 155
+        },
+        {
+            "id": 31,
+            "class_name": "bakery_shop",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 72
+        },
+        {
+            "id": 32,
+            "class_name": "balcony_exterior",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 92
+        },
+        {
+            "id": 33,
+            "class_name": "balcony_interior",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 78
+        },
+        {
+            "id": 34,
+            "class_name": "ball_pit",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 10
+        },
+        {
+            "id": 35,
+            "class_name": "ballroom",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 120
+        },
+        {
+            "id": 36,
+            "class_name": "bamboo_forest",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 22
+        },
+        {
+            "id": 37,
+            "class_name": "bank_vault",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 6
+        },
+        {
+            "id": 38,
+            "class_name": "banquet_hall",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 143
+        },
+        {
+            "id": 39,
+            "class_name": "bar",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 98
+        },
+        {
+            "id": 40,
+            "class_name": "barn",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 195
+        },
+        {
+            "id": 41,
+            "class_name": "barndoor",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 36
+        },
+        {
+            "id": 42,
+            "class_name": "baseball_field",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 1487
+        },
+        {
+            "id": 43,
+            "class_name": "basement",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 93
+        },
+        {
+            "id": 44,
+            "class_name": "basketball_court_indoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 73
+        },
+        {
+            "id": 45,
+            "class_name": "bathroom",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 1406
+        },
+        {
+            "id": 46,
+            "class_name": "bazaar_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 8
+        },
+        {
+            "id": 47,
+            "class_name": "bazaar_outdoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 40
+        },
+        {
+            "id": 48,
+            "class_name": "beach",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 1380
+        },
+        {
+            "id": 49,
+            "class_name": "beach_house",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 138
+        },
+        {
+            "id": 50,
+            "class_name": "beauty_salon",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 11
+        },
+        {
+            "id": 51,
+            "class_name": "bedchamber",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 14
+        },
+        {
+            "id": 52,
+            "class_name": "bedroom",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 1085
+        },
+        {
+            "id": 53,
+            "class_name": "beer_garden",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 43
+        },
+        {
+            "id": 54,
+            "class_name": "beer_hall",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 59
+        },
+        {
+            "id": 55,
+            "class_name": "berth",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 20
+        },
+        {
+            "id": 56,
+            "class_name": "biology_laboratory",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 6
+        },
+        {
+            "id": 57,
+            "class_name": "boardwalk",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 129
+        },
+        {
+            "id": 58,
+            "class_name": "boat_deck",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 103
+        },
+        {
+            "id": 59,
+            "class_name": "boathouse",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 98
+        },
+        {
+            "id": 60,
+            "class_name": "bookstore",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 46
+        },
+        {
+            "id": 61,
+            "class_name": "booth_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 41
+        },
+        {
+            "id": 62,
+            "class_name": "botanical_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 1036
+        },
+        {
+            "id": 63,
+            "class_name": "bow_window_indoor",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 82
+        },
+        {
+            "id": 64,
+            "class_name": "bowling_alley",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 14
+        },
+        {
+            "id": 65,
+            "class_name": "boxing_ring",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 23
+        },
+        {
+            "id": 66,
+            "class_name": "bridge",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 1023
+        },
+        {
+            "id": 67,
+            "class_name": "building_facade",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 841
+        },
+        {
+            "id": 68,
+            "class_name": "bullring",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 8
+        },
+        {
+            "id": 69,
+            "class_name": "burial_chamber",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 91
+        },
+        {
+            "id": 70,
+            "class_name": "bus_interior",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 20
+        },
+        {
+            "id": 71,
+            "class_name": "bus_station_indoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 30
+        },
+        {
+            "id": 72,
+            "class_name": "butchers_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 19
+        },
+        {
+            "id": 73,
+            "class_name": "butte",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 34
+        },
+        {
+            "id": 74,
+            "class_name": "cabin_outdoor",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 44
+        },
+        {
+            "id": 75,
+            "class_name": "cafeteria",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 11
+        },
+        {
+            "id": 76,
+            "class_name": "campsite",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 198
+        },
+        {
+            "id": 77,
+            "class_name": "campus",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 129
+        },
+        {
+            "id": 78,
+            "class_name": "canal_natural",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 135
+        },
+        {
+            "id": 79,
+            "class_name": "canal_urban",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 132
+        },
+        {
+            "id": 80,
+            "class_name": "candy_store",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 29
+        },
+        {
+            "id": 81,
+            "class_name": "canyon",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 830
+        },
+        {
+            "id": 82,
+            "class_name": "car_interior",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 725
+        },
+        {
+            "id": 83,
+            "class_name": "carrousel",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 11
+        },
+        {
+            "id": 84,
+            "class_name": "castle",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 689
+        },
+        {
+            "id": 85,
+            "class_name": "catacomb",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 88
+        },
+        {
+            "id": 86,
+            "class_name": "cemetery",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 668
+        },
+        {
+            "id": 87,
+            "class_name": "chalet",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 48
+        },
+        {
+            "id": 88,
+            "class_name": "chemistry_lab",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 5
+        },
+        {
+            "id": 89,
+            "class_name": "childs_room",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 38
+        },
+        {
+            "id": 90,
+            "class_name": "church_indoor",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 643
+        },
+        {
+            "id": 91,
+            "class_name": "church_outdoor",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 605
+        },
+        {
+            "id": 92,
+            "class_name": "classroom",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 71
+        },
+        {
+            "id": 93,
+            "class_name": "clean_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 6
+        },
+        {
+            "id": 94,
+            "class_name": "cliff",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 566
+        },
+        {
+            "id": 95,
+            "class_name": "closet",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 72
+        },
+        {
+            "id": 96,
+            "class_name": "clothing_store",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 34
+        },
+        {
+            "id": 97,
+            "class_name": "coast",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 547
+        },
+        {
+            "id": 98,
+            "class_name": "cockpit",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 54
+        },
+        {
+            "id": 99,
+            "class_name": "coffee_shop",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 72
+        },
+        {
+            "id": 100,
+            "class_name": "computer_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 6
+        },
+        {
+            "id": 101,
+            "class_name": "conference_center",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 33
+        },
+        {
+            "id": 102,
+            "class_name": "conference_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 36
+        },
+        {
+            "id": 103,
+            "class_name": "construction_site",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 97
+        },
+        {
+            "id": 104,
+            "class_name": "corn_field",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 76
+        },
+        {
+            "id": 105,
+            "class_name": "corral",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 78
+        },
+        {
+            "id": 106,
+            "class_name": "corridor",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 521
+        },
+        {
+            "id": 107,
+            "class_name": "cottage",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 97
+        },
+        {
+            "id": 108,
+            "class_name": "courthouse",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 116
+        },
+        {
+            "id": 109,
+            "class_name": "courtyard",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 157
+        },
+        {
+            "id": 110,
+            "class_name": "creek",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 499
+        },
+        {
+            "id": 111,
+            "class_name": "crevasse",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 8
+        },
+        {
+            "id": 112,
+            "class_name": "crosswalk",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 99
+        },
+        {
+            "id": 113,
+            "class_name": "dam",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 74
+        },
+        {
+            "id": 114,
+            "class_name": "delicatessen",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 24
+        },
+        {
+            "id": 115,
+            "class_name": "department_store",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 62
+        },
+        {
+            "id": 116,
+            "class_name": "desert_road",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 28
+        },
+        {
+            "id": 117,
+            "class_name": "desert_sand",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 128
+        },
+        {
+            "id": 118,
+            "class_name": "desert_vegetation",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 176
+        },
+        {
+            "id": 119,
+            "class_name": "diner_outdoor",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 72
+        },
+        {
+            "id": 120,
+            "class_name": "dining_hall",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 87
+        },
+        {
+            "id": 121,
+            "class_name": "dining_room",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 482
+        },
+        {
+            "id": 122,
+            "class_name": "discotheque",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 148
+        },
+        {
+            "id": 123,
+            "class_name": "doorway_outdoor",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 86
+        },
+        {
+            "id": 124,
+            "class_name": "dorm_room",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 40
+        },
+        {
+            "id": 125,
+            "class_name": "downtown",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 147
+        },
+        {
+            "id": 126,
+            "class_name": "dressing_room",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 5
+        },
+        {
+            "id": 127,
+            "class_name": "driveway",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 108
+        },
+        {
+            "id": 128,
+            "class_name": "drugstore",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 6
+        },
+        {
+            "id": 129,
+            "class_name": "elevator_door",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 8
+        },
+        {
+            "id": 130,
+            "class_name": "elevator_lobby",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 35
+        },
+        {
+            "id": 131,
+            "class_name": "elevator_shaft",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 24
+        },
+        {
+            "id": 132,
+            "class_name": "embassy",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 480
+        },
+        {
+            "id": 133,
+            "class_name": "engine_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 32
+        },
+        {
+            "id": 134,
+            "class_name": "entrance_hall",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 140
+        },
+        {
+            "id": 135,
+            "class_name": "escalator_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 7
+        },
+        {
+            "id": 136,
+            "class_name": "excavation",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 84
+        },
+        {
+            "id": 137,
+            "class_name": "fabric_store",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 6
+        },
+        {
+            "id": 138,
+            "class_name": "farm",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 46
+        },
+        {
+            "id": 139,
+            "class_name": "fastfood_restaurant",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 22
+        },
+        {
+            "id": 140,
+            "class_name": "field_cultivated",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 104
+        },
+        {
+            "id": 141,
+            "class_name": "field_road",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 85
+        },
+        {
+            "id": 142,
+            "class_name": "field_wild",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 118
+        },
+        {
+            "id": 143,
+            "class_name": "fire_escape",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 59
+        },
+        {
+            "id": 144,
+            "class_name": "fire_station",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 72
+        },
+        {
+            "id": 145,
+            "class_name": "fishpond",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 36
+        },
+        {
+            "id": 146,
+            "class_name": "flea_market_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 34
+        },
+        {
+            "id": 147,
+            "class_name": "florist_shop_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 80
+        },
+        {
+            "id": 148,
+            "class_name": "food_court",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 33
+        },
+        {
+            "id": 149,
+            "class_name": "football_field",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 100
+        },
+        {
+            "id": 150,
+            "class_name": "forest_broadleaf",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 475
+        },
+        {
+            "id": 151,
+            "class_name": "forest_path",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 470
+        },
+        {
+            "id": 152,
+            "class_name": "forest_road",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 79
+        },
+        {
+            "id": 153,
+            "class_name": "formal_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 164
+        },
+        {
+            "id": 154,
+            "class_name": "fountain",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 451
+        },
+        {
+            "id": 155,
+            "class_name": "galley",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 7
+        },
+        {
+            "id": 156,
+            "class_name": "garage_indoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 28
+        },
+        {
+            "id": 157,
+            "class_name": "garage_outdoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 171
+        },
+        {
+            "id": 158,
+            "class_name": "gas_station",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 65
+        },
+        {
+            "id": 159,
+            "class_name": "gazebo_exterior",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 15
+        },
+        {
+            "id": 160,
+            "class_name": "general_store_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 8
+        },
+        {
+            "id": 161,
+            "class_name": "general_store_outdoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 80
+        },
+        {
+            "id": 162,
+            "class_name": "gift_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 20
+        },
+        {
+            "id": 163,
+            "class_name": "glacier",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 208
+        },
+        {
+            "id": 164,
+            "class_name": "golf_course",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 450
+        },
+        {
+            "id": 165,
+            "class_name": "greenhouse_indoor",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 28
+        },
+        {
+            "id": 166,
+            "class_name": "greenhouse_outdoor",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 9
+        },
+        {
+            "id": 167,
+            "class_name": "grotto",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 60
+        },
+        {
+            "id": 168,
+            "class_name": "gymnasium_indoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 9
+        },
+        {
+            "id": 169,
+            "class_name": "hangar_indoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 10
+        },
+        {
+            "id": 170,
+            "class_name": "hangar_outdoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 13
+        },
+        {
+            "id": 171,
+            "class_name": "harbor",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 431
+        },
+        {
+            "id": 172,
+            "class_name": "hardware_store",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 9
+        },
+        {
+            "id": 173,
+            "class_name": "hayfield",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 22
+        },
+        {
+            "id": 174,
+            "class_name": "heliport",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 34
+        },
+        {
+            "id": 175,
+            "class_name": "highway",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 428
+        },
+        {
+            "id": 176,
+            "class_name": "home_office",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 72
+        },
+        {
+            "id": 177,
+            "class_name": "home_theater",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 17
+        },
+        {
+            "id": 178,
+            "class_name": "hospital",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 34
+        },
+        {
+            "id": 179,
+            "class_name": "hospital_room",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 42
+        },
+        {
+            "id": 180,
+            "class_name": "hot_spring",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 73
+        },
+        {
+            "id": 181,
+            "class_name": "hotel_outdoor",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 98
+        },
+        {
+            "id": 182,
+            "class_name": "hotel_room",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 188
+        },
+        {
+            "id": 183,
+            "class_name": "house",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 422
+        },
+        {
+            "id": 184,
+            "class_name": "hunting_lodge_outdoor",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 42
+        },
+        {
+            "id": 185,
+            "class_name": "ice_cream_parlor",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 20
+        },
+        {
+            "id": 186,
+            "class_name": "ice_floe",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 60
+        },
+        {
+            "id": 187,
+            "class_name": "ice_shelf",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 21
+        },
+        {
+            "id": 188,
+            "class_name": "ice_skating_rink_indoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 6
+        },
+        {
+            "id": 189,
+            "class_name": "ice_skating_rink_outdoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 39
+        },
+        {
+            "id": 190,
+            "class_name": "iceberg",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 50
+        },
+        {
+            "id": 191,
+            "class_name": "igloo",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 23
+        },
+        {
+            "id": 192,
+            "class_name": "industrial_area",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 408
+        },
+        {
+            "id": 193,
+            "class_name": "inn_outdoor",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 167
+        },
+        {
+            "id": 194,
+            "class_name": "islet",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 99
+        },
+        {
+            "id": 195,
+            "class_name": "jacuzzi_indoor",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 5
+        },
+        {
+            "id": 196,
+            "class_name": "jail_cell",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 25
+        },
+        {
+            "id": 197,
+            "class_name": "japanese_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 97
+        },
+        {
+            "id": 198,
+            "class_name": "jewelry_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 13
+        },
+        {
+            "id": 199,
+            "class_name": "junkyard",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 105
+        },
+        {
+            "id": 200,
+            "class_name": "kasbah",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 55
+        },
+        {
+            "id": 201,
+            "class_name": "kennel_outdoor",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 13
+        },
+        {
+            "id": 202,
+            "class_name": "kindergarden_classroom",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 41
+        },
+        {
+            "id": 203,
+            "class_name": "kitchen",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 392
+        },
+        {
+            "id": 204,
+            "class_name": "lagoon",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 389
+        },
+        {
+            "id": 205,
+            "class_name": "lake_natural",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 383
+        },
+        {
+            "id": 206,
+            "class_name": "landfill",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 54
+        },
+        {
+            "id": 207,
+            "class_name": "landing_deck",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 12
+        },
+        {
+            "id": 208,
+            "class_name": "laundromat",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 17
+        },
+        {
+            "id": 209,
+            "class_name": "lawn",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 207
+        },
+        {
+            "id": 210,
+            "class_name": "lecture_room",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 57
+        },
+        {
+            "id": 211,
+            "class_name": "legislative_chamber",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 18
+        },
+        {
+            "id": 212,
+            "class_name": "library_indoor",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 63
+        },
+        {
+            "id": 213,
+            "class_name": "library_outdoor",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 81
+        },
+        {
+            "id": 214,
+            "class_name": "lighthouse",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 374
+        },
+        {
+            "id": 215,
+            "class_name": "living_room",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 371
+        },
+        {
+            "id": 216,
+            "class_name": "loading_dock",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 48
+        },
+        {
+            "id": 217,
+            "class_name": "lobby",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 367
+        },
+        {
+            "id": 218,
+            "class_name": "lock_chamber",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 25
+        },
+        {
+            "id": 219,
+            "class_name": "locker_room",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 16
+        },
+        {
+            "id": 220,
+            "class_name": "mansion",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 366
+        },
+        {
+            "id": 221,
+            "class_name": "manufactured_home",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 98
+        },
+        {
+            "id": 222,
+            "class_name": "market_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 7
+        },
+        {
+            "id": 223,
+            "class_name": "market_outdoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 104
+        },
+        {
+            "id": 224,
+            "class_name": "marsh",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 364
+        },
+        {
+            "id": 225,
+            "class_name": "martial_arts_gym",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 28
+        },
+        {
+            "id": 226,
+            "class_name": "mausoleum",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 89
+        },
+        {
+            "id": 227,
+            "class_name": "medina",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 68
+        },
+        {
+            "id": 228,
+            "class_name": "mezzanine",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 15
+        },
+        {
+            "id": 229,
+            "class_name": "moat_water",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 17
+        },
+        {
+            "id": 230,
+            "class_name": "mosque_outdoor",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 46
+        },
+        {
+            "id": 231,
+            "class_name": "motel",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 113
+        },
+        {
+            "id": 232,
+            "class_name": "mountain",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 334
+        },
+        {
+            "id": 233,
+            "class_name": "mountain_path",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 56
+        },
+        {
+            "id": 234,
+            "class_name": "mountain_snowy",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 60
+        },
+        {
+            "id": 235,
+            "class_name": "movie_theater_indoor",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 12
+        },
+        {
+            "id": 236,
+            "class_name": "museum_indoor",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 55
+        },
+        {
+            "id": 237,
+            "class_name": "museum_outdoor",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 51
+        },
+        {
+            "id": 238,
+            "class_name": "music_studio",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 87
+        },
+        {
+            "id": 239,
+            "class_name": "natural_history_museum",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 58
+        },
+        {
+            "id": 240,
+            "class_name": "nursery",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 26
+        },
+        {
+            "id": 241,
+            "class_name": "nursing_home",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 15
+        },
+        {
+            "id": 242,
+            "class_name": "oast_house",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 22
+        },
+        {
+            "id": 243,
+            "class_name": "ocean",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 331
+        },
+        {
+            "id": 244,
+            "class_name": "office",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 179
+        },
+        {
+            "id": 245,
+            "class_name": "office_building",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 318
+        },
+        {
+            "id": 246,
+            "class_name": "office_cubicles",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 12
+        },
+        {
+            "id": 247,
+            "class_name": "oilrig",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 18
+        },
+        {
+            "id": 248,
+            "class_name": "operating_room",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 8
+        },
+        {
+            "id": 249,
+            "class_name": "orchard",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 94
+        },
+        {
+            "id": 250,
+            "class_name": "orchestra_pit",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 65
+        },
+        {
+            "id": 251,
+            "class_name": "pagoda",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 71
+        },
+        {
+            "id": 252,
+            "class_name": "palace",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 315
+        },
+        {
+            "id": 253,
+            "class_name": "pantry",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 29
+        },
+        {
+            "id": 254,
+            "class_name": "park",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 173
+        },
+        {
+            "id": 255,
+            "class_name": "parking_garage_indoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 9
+        },
+        {
+            "id": 256,
+            "class_name": "parking_garage_outdoor",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 14
+        },
+        {
+            "id": 257,
+            "class_name": "parking_lot",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 315
+        },
+        {
+            "id": 258,
+            "class_name": "pasture",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 226
+        },
+        {
+            "id": 259,
+            "class_name": "patio",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 124
+        },
+        {
+            "id": 260,
+            "class_name": "pavilion",
+            "coarse_id": 15,
+            "coarse_name": "misc_structured",
+            "train_images": 33
+        },
+        {
+            "id": 261,
+            "class_name": "pet_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 9
+        },
+        {
+            "id": 262,
+            "class_name": "pharmacy",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 9
+        },
+        {
+            "id": 263,
+            "class_name": "phone_booth",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 51
+        },
+        {
+            "id": 264,
+            "class_name": "physics_laboratory",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 15
+        },
+        {
+            "id": 265,
+            "class_name": "picnic_area",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 52
+        },
+        {
+            "id": 266,
+            "class_name": "pier",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 309
+        },
+        {
+            "id": 267,
+            "class_name": "pizzeria",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 34
+        },
+        {
+            "id": 268,
+            "class_name": "playground",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 209
+        },
+        {
+            "id": 269,
+            "class_name": "playroom",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 61
+        },
+        {
+            "id": 270,
+            "class_name": "plaza",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 116
+        },
+        {
+            "id": 271,
+            "class_name": "pond",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 298
+        },
+        {
+            "id": 272,
+            "class_name": "porch",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 298
+        },
+        {
+            "id": 273,
+            "class_name": "promenade",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 149
+        },
+        {
+            "id": 274,
+            "class_name": "pub_indoor",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 60
+        },
+        {
+            "id": 275,
+            "class_name": "racecourse",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 70
+        },
+        {
+            "id": 276,
+            "class_name": "raceway",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 89
+        },
+        {
+            "id": 277,
+            "class_name": "raft",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 218
+        },
+        {
+            "id": 278,
+            "class_name": "railroad_track",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 291
+        },
+        {
+            "id": 279,
+            "class_name": "rainforest",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 290
+        },
+        {
+            "id": 280,
+            "class_name": "reception",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 30
+        },
+        {
+            "id": 281,
+            "class_name": "recreation_room",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 36
+        },
+        {
+            "id": 282,
+            "class_name": "repair_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 16
+        },
+        {
+            "id": 283,
+            "class_name": "residential_neighborhood",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 186
+        },
+        {
+            "id": 284,
+            "class_name": "restaurant",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 287
+        },
+        {
+            "id": 285,
+            "class_name": "restaurant_kitchen",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 36
+        },
+        {
+            "id": 286,
+            "class_name": "restaurant_patio",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 195
+        },
+        {
+            "id": 287,
+            "class_name": "rice_paddy",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 80
+        },
+        {
+            "id": 288,
+            "class_name": "river",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 283
+        },
+        {
+            "id": 289,
+            "class_name": "rock_arch",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 39
+        },
+        {
+            "id": 290,
+            "class_name": "roof_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 141
+        },
+        {
+            "id": 291,
+            "class_name": "rope_bridge",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 14
+        },
+        {
+            "id": 292,
+            "class_name": "ruin",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 181
+        },
+        {
+            "id": 293,
+            "class_name": "runway",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 152
+        },
+        {
+            "id": 294,
+            "class_name": "sandbox",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 11
+        },
+        {
+            "id": 295,
+            "class_name": "sauna",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 6
+        },
+        {
+            "id": 296,
+            "class_name": "schoolhouse",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 22
+        },
+        {
+            "id": 297,
+            "class_name": "science_museum",
+            "coarse_id": 2,
+            "coarse_name": "education_culture",
+            "train_images": 39
+        },
+        {
+            "id": 298,
+            "class_name": "server_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 19
+        },
+        {
+            "id": 299,
+            "class_name": "shed",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 280
+        },
+        {
+            "id": 300,
+            "class_name": "shoe_shop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 11
+        },
+        {
+            "id": 301,
+            "class_name": "shopfront",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 173
+        },
+        {
+            "id": 302,
+            "class_name": "shopping_mall_indoor",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 11
+        },
+        {
+            "id": 303,
+            "class_name": "shower",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 43
+        },
+        {
+            "id": 304,
+            "class_name": "ski_resort",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 112
+        },
+        {
+            "id": 305,
+            "class_name": "ski_slope",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 177
+        },
+        {
+            "id": 306,
+            "class_name": "sky",
+            "coarse_id": 15,
+            "coarse_name": "misc_structured",
+            "train_images": 111
+        },
+        {
+            "id": 307,
+            "class_name": "skyscraper",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 279
+        },
+        {
+            "id": 308,
+            "class_name": "slum",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 108
+        },
+        {
+            "id": 309,
+            "class_name": "snowfield",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 153
+        },
+        {
+            "id": 310,
+            "class_name": "soccer_field",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 103
+        },
+        {
+            "id": 311,
+            "class_name": "stable",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 19
+        },
+        {
+            "id": 312,
+            "class_name": "stadium_baseball",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 265
+        },
+        {
+            "id": 313,
+            "class_name": "stadium_football",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 264
+        },
+        {
+            "id": 314,
+            "class_name": "stadium_soccer",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 95
+        },
+        {
+            "id": 315,
+            "class_name": "stage_indoor",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 72
+        },
+        {
+            "id": 316,
+            "class_name": "stage_outdoor",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 40
+        },
+        {
+            "id": 317,
+            "class_name": "staircase",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 263
+        },
+        {
+            "id": 318,
+            "class_name": "storage_room",
+            "coarse_id": 15,
+            "coarse_name": "misc_structured",
+            "train_images": 19
+        },
+        {
+            "id": 319,
+            "class_name": "street",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 229
+        },
+        {
+            "id": 320,
+            "class_name": "subway_station_platform",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 45
+        },
+        {
+            "id": 321,
+            "class_name": "supermarket",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 54
+        },
+        {
+            "id": 322,
+            "class_name": "sushi_bar",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 12
+        },
+        {
+            "id": 323,
+            "class_name": "swamp",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 260
+        },
+        {
+            "id": 324,
+            "class_name": "swimming_hole",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 253
+        },
+        {
+            "id": 325,
+            "class_name": "swimming_pool_indoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 32
+        },
+        {
+            "id": 326,
+            "class_name": "swimming_pool_outdoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 253
+        },
+        {
+            "id": 327,
+            "class_name": "synagogue_outdoor",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 27
+        },
+        {
+            "id": 328,
+            "class_name": "television_room",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 52
+        },
+        {
+            "id": 329,
+            "class_name": "television_studio",
+            "coarse_id": 12,
+            "coarse_name": "entertainment_leisure",
+            "train_images": 34
+        },
+        {
+            "id": 330,
+            "class_name": "temple_asia",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 250
+        },
+        {
+            "id": 331,
+            "class_name": "throne_room",
+            "coarse_id": 10,
+            "coarse_name": "religious_historic",
+            "train_images": 10
+        },
+        {
+            "id": 332,
+            "class_name": "ticket_booth",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 11
+        },
+        {
+            "id": 333,
+            "class_name": "topiary_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 49
+        },
+        {
+            "id": 334,
+            "class_name": "tower",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 250
+        },
+        {
+            "id": 335,
+            "class_name": "toyshop",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 17
+        },
+        {
+            "id": 336,
+            "class_name": "train_interior",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 24
+        },
+        {
+            "id": 337,
+            "class_name": "train_station_platform",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 242
+        },
+        {
+            "id": 338,
+            "class_name": "tree_farm",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 74
+        },
+        {
+            "id": 339,
+            "class_name": "tree_house",
+            "coarse_id": 0,
+            "coarse_name": "indoor_residential",
+            "train_images": 14
+        },
+        {
+            "id": 340,
+            "class_name": "trench",
+            "coarse_id": 15,
+            "coarse_name": "misc_structured",
+            "train_images": 48
+        },
+        {
+            "id": 341,
+            "class_name": "tundra",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 216
+        },
+        {
+            "id": 342,
+            "class_name": "underwater_ocean_deep",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 241
+        },
+        {
+            "id": 343,
+            "class_name": "utility_room",
+            "coarse_id": 3,
+            "coarse_name": "industrial_workplace",
+            "train_images": 16
+        },
+        {
+            "id": 344,
+            "class_name": "valley",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 238
+        },
+        {
+            "id": 345,
+            "class_name": "vegetable_garden",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 232
+        },
+        {
+            "id": 346,
+            "class_name": "veterinarians_office",
+            "coarse_id": 13,
+            "coarse_name": "shopping_service",
+            "train_images": 8
+        },
+        {
+            "id": 347,
+            "class_name": "viaduct",
+            "coarse_id": 4,
+            "coarse_name": "transportation",
+            "train_images": 33
+        },
+        {
+            "id": 348,
+            "class_name": "village",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 205
+        },
+        {
+            "id": 349,
+            "class_name": "vineyard",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 93
+        },
+        {
+            "id": 350,
+            "class_name": "volcano",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 46
+        },
+        {
+            "id": 351,
+            "class_name": "volleyball_court_outdoor",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 7
+        },
+        {
+            "id": 352,
+            "class_name": "waiting_room",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 46
+        },
+        {
+            "id": 353,
+            "class_name": "water_park",
+            "coarse_id": 9,
+            "coarse_name": "sports_recreation",
+            "train_images": 82
+        },
+        {
+            "id": 354,
+            "class_name": "water_tower",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 44
+        },
+        {
+            "id": 355,
+            "class_name": "waterfall",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 230
+        },
+        {
+            "id": 356,
+            "class_name": "watering_hole",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 91
+        },
+        {
+            "id": 357,
+            "class_name": "wave",
+            "coarse_id": 8,
+            "coarse_name": "water_coastal",
+            "train_images": 218
+        },
+        {
+            "id": 358,
+            "class_name": "wet_bar",
+            "coarse_id": 11,
+            "coarse_name": "food_dining",
+            "train_images": 21
+        },
+        {
+            "id": 359,
+            "class_name": "wheat_field",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 69
+        },
+        {
+            "id": 360,
+            "class_name": "wind_farm",
+            "coarse_id": 14,
+            "coarse_name": "infrastructure_utility",
+            "train_images": 156
+        },
+        {
+            "id": 361,
+            "class_name": "windmill",
+            "coarse_id": 6,
+            "coarse_name": "rural_agricultural",
+            "train_images": 206
+        },
+        {
+            "id": 362,
+            "class_name": "yard",
+            "coarse_id": 5,
+            "coarse_name": "urban_built",
+            "train_images": 103
+        },
+        {
+            "id": 363,
+            "class_name": "youth_hostel",
+            "coarse_id": 1,
+            "coarse_name": "indoor_public",
+            "train_images": 14
+        },
+        {
+            "id": 364,
+            "class_name": "zen_garden",
+            "coarse_id": 7,
+            "coarse_name": "natural_landscape",
+            "train_images": 20
+        }
+    ]
+}
